@@ -65,5 +65,5 @@ List of all actors:
 	spoiled_girl
 	normal_woman
     
-**Sound effects must be in the .mp3 format and placed in /home/user/.voxtalk/soundEffects
+**Sound effects must be in the .mp3, ogg, or .wav format and placed in /home/user/.voxtalk/soundEffects
 To use footsteps.mp3: put '\*footsteps' in your script**
